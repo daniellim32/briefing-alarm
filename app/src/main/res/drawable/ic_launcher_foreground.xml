@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 108dp 적응형 아이콘: 해와 시계 바늘 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M54,30a24,24 0,1 1,0 48a24,24 0,1 1,0 -48z" />
+    <path
+        android:fillColor="#1E5AA8"
+        android:pathData="M52,38h4v18h-4z" />
+    <path
+        android:fillColor="#1E5AA8"
+        android:pathData="M54,52l12,8l-2,3.4l-12,-8z" />
+</vector>
